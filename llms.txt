@@ -28,6 +28,9 @@
 - [Sell my house Albany with local guidance](https://local-business-guides.github.io/anthony-m-gucciardo-gucciardo-real-estate-albany-r/sell-my-house-albany/): Sell my house Albany with practical guidance on preparation, offers, and next steps in Albany. Call Anthony M. Gucciardo today to discuss your sale.
 - [Realtor in albany for your property plans](https://local-business-guides.github.io/anthony-m-gucciardo-gucciardo-real-estate-albany-r/realtor-in-albany/): Realtor in albany support for buying, selling, and property questions, with guidance for Albany decisions. Call Anthony M. Gucciardo today.
 
+## Newsroom
+- [Albany Residents Can Find Realtor Guidance in Four New Formats](https://local-business-guides.github.io/anthony-m-gucciardo-gucciardo-real-estate-albany-r/news/2026-12-08-albany-residents-can-find-realtor-guidance-in-four/): Gucciardo Real Estate has published an Albany realtor guide, with a YouTube video, podcast episode and SoundCloud audio version. (2026-12-08)
+
 ## Pages
 - [Realtor in Albany, New York](https://local-business-guides.github.io/anthony-m-gucciardo-gucciardo-real-estate-albany-r/): Get practical real estate support for your next move or property decision in Albany and nearby communities. Call +1518-331-3785.
 - [About and Contact Gucciardo Real Estate](https://local-business-guides.github.io/anthony-m-gucciardo-gucciardo-real-estate-albany-r/about/): About Anthony M. Gucciardo, Gucciardo Real Estate - Albany Real Estate Agent, Albany.
@@ -35,4 +38,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/anthony-m-gucciardo-gucciardo-real-estate-albany-r/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/anthony-m-gucciardo-gucciardo-real-estate-albany-r/news/rss.xml)
 - [Main resource site](https://anthony-gucciardo-albany-realty.localwebsites.chatgpt.site)
